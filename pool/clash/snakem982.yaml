@@ -1,21 +1,60 @@
 proxies:
-- name: 🇨🇳 CN_53
+- name: 🇨🇳 CN_71
   server: sclass-01.catcat321.com
-  port: 20101
+  port: 20018
+  type: trojan
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇨🇳 CN_72
+  server: sclass-01.catcat321.com
+  port: 20177
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: sg.catxstar.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇨🇳 CN_73
+  server: sclass-01.catcat321.com
+  port: 20103
   type: trojan
   password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
   sni: hk.catxstar.com
   skip-cert-verify: true
   udp: true
 - name: 🇩🇪 德国 | DEU
-  server: 135.126.21.107
+  server: bookend.filnex.baby
   port: 443
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de2-balance.rezproffx.ru
-  skip-cert-verify: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: ferncrest.gerqix.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: bookend.filnex.baby
+  udp: true
 - name: 🇩🇪 德国 | DEU 2
+  server: pebble.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: windlass.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de2.v1
+  udp: true
+- name: 🇩🇪 德国 | DEU 3
   server: sunfield.moltex.click
   port: 443
   type: vless
@@ -32,7 +71,133 @@ proxies:
     host: sunfield.moltex.click
     mode: auto
   udp: true
-- name: 🇩🇪 德国 | DEU 3
+- name: 🇩🇪 德国 | DEU 4
+  server: sandstone.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: sandstone.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de6.v1
+  udp: true
+- name: 🇩🇪 德国 | DEU 5
+  server: 135.126.21.106
+  port: 443
+  type: hysteria2
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de1-balance.rezproffx.ru
+  skip-cert-verify: true
+- name: 🇩🇪 德国 | DEU 6
+  server: 185.16.110.62
+  port: 2052
+  type: vless
+  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  tls: false
+  network: ws
+  ws-opts:
+    path: /?ed=2052
+    headers:
+      Host: cd90.u8o.lol
+  udp: true
+- name: 🇩🇪 德国 | DEU 7
+  server: pigment.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: fieldmark.merlano.monster
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de2/sync
+    host: pigment.merlano.monster
+    mode: auto
+  udp: true
+- name: 🇩🇪 德国 | DEU 8
+  server: foliose.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: bookcloth.merlano.monster
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: foliose.merlano.monster
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: 109.94.164.74
+  port: 2080
+  type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪 德国 | DEU 10
+  server: woodgrain.filnex.baby
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: larchbank.elvano.website
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: woodgrain.filnex.baby
+  udp: true
+- name: 🇩🇪 德国 | DEU 11
+  server: cobblestone.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: cobblestone.merlano.monster
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  udp: true
+- name: 🇩🇪 德国 | DEU 12
+  server: r2.pythonmakemigreat.wiki
+  port: 8443
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  servername: assets.study.golangwikito.cfd
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: assets.study.golangwikito.cfd
+    mode: packet-up
+    x-padding-bytes: 100-500
+  udp: true
+- name: 🇩🇪 德国 | DEU 13
   server: prairie.moltex.click
   port: 443
   type: vless
@@ -49,38 +214,7 @@ proxies:
     host: prairie.moltex.click
     mode: auto
   udp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: cobblestone.merlano.monster
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: cobblestone.merlano.monster
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de5.v1
-  udp: true
-- name: 🇩🇪 德国 | DEU 5
-  server: woodgrain.filnex.baby
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - http/1.1
-  servername: larchbank.elvano.website
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-  udp: true
-- name: 🇩🇪 德国 | DEU 6
+- name: 🇩🇪 德国 | DEU 14
   server: 196.198.111.166
   port: 8443
   type: vless
@@ -90,6 +224,85 @@ proxies:
   servername: usr-6b09ce88-api-v3.alcors.net
   client-fingerprint: firefox
   network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 15
+  server: 47.254.170.95
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 | DEU 16
+  server: copperplate.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: copperplate.gerqix.online
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de6/sync
+    host: copperplate.gerqix.online
+    mode: auto
+  udp: true
+- name: 🇩🇪 德国 | DEU 17
+  server: harbor.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: moorhen.gerqix.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: harbor.gerqix.online
+  udp: true
+- name: 🇩🇪 德国 | DEU 18
+  server: enter.toyotacamry2026.ir
+  port: 42130
+  type: vless
+  uuid: 2729e79d-1638-403d-b55c-83c2182a7ea0
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
+  servername: login.zanjanphone.ir
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: login.zanjanphone.ir
+  udp: true
+- name: 🇩🇪 德国 | DEU 19
+  server: 135.126.21.107
+  port: 443
+  type: hysteria2
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  skip-cert-verify: true
+- name: 🇩🇪 德国 | DEU 20
+  server: sienna.merlano.monster
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: sienna.merlano.monster
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
   udp: true
 - name: 🇪🇪 爱沙尼亚 | EST
   server: 82.202.182.32
@@ -104,7 +317,36 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- name: 🇪🇪 爱沙尼亚 | EST 2
+  server: 82.202.182.12
+  port: 5269
+  type: vless
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
+  reality-opts:
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: 9473acb8aaf08627
+  servername: max.ru
+  client-fingerprint: qq
+  network: tcp
+  udp: true
 - name: 🇪🇸 西班牙 | ESP
+  server: 194.58.60.228
+  port: 443
+  type: vless
+  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  tls: true
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: c5548af15927b698
+  servername: node43.lmdscdn.ru
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: livestreamcontent
+  udp: true
+- name: 🇪🇸 西班牙 | ESP 2
   server: api.ferrin.uk
   port: 443
   type: vless
@@ -120,104 +362,61 @@ proxies:
     host: api.ferrin.uk
     mode: stream-one
   udp: true
-- name: 🇫🇷 法国 | FRA
-  server: 108.158.198.2
-  port: 443
-  type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  tls: true
-  alpn:
-  - http/1.1
-  servername: dkfsoyk9ju2as.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-  udp: true
-- name: 🇫🇷 法国 | FRA 2
-  server: 167.82.64.7
-  port: 443
-  type: vless
-  uuid: XpnTeam-5
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: Wssmx.global.ssl.fastly.net
-    mode: auto
-    x-padding-bytes: 100-1000
-  udp: true
 - name: 🇬🇧 英国 | GBR
-  server: 128.254.186.163
-  port: 13337
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
+  server: 136.148.83.71
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+  client-fingerprint: qq
+  network: tcp
+  udp: true
 - name: 🇬🇧 英国 | GBR 2
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇬🇧 英国 | GBR 3
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  server: 136.148.83.70
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+  client-fingerprint: qq
+  network: tcp
   udp: true
 - name: 🇭🇰 香港 | HKG
-  server: 8.217.1.203
-  port: 8443
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
 - name: 🇭🇰 香港 | HKG 2
-  server: no.cloudbai.bond
-  port: 12960
-  type: vless
-  uuid: 5084f2b7-ebe1-4a8d-857a-559a9343fbb9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
+  server: 47.244.120.197
+  port: 36703
+  type: vmess
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /arki
   udp: true
 - name: 🇭🇰 香港 | HKG 3
-  server: free.fugui.lol
-  port: 54075
-  type: vless
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
-  tls: true
-  packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  servername: swdist.apple.com
-  client-fingerprint: ios
-  network: tcp
+  server: 47.244.120.197
+  port: 23026
+  type: vmess
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+  udp: true
 - name: 🇭🇰 香港 | HKG 4
   server: 47.86.90.31
   port: 443
@@ -234,115 +433,71 @@ proxies:
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
   udp: true
-- name: 🇭🇰 香港 | HKG 5
-  server: u2xak.mjanyt.com
-  port: 1661
-  type: anytls
-  password: 967fbc94-fccd-46c2-9241-be92d4906186
+- name: 🇮🇱 以色列 | ISR
+  server: 13.141.36.63
+  port: 443
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
   udp: true
-  sni: any.mjanyt.com
-  skip-cert-verify: true
 - name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 3
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 4
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 5
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 6
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 7
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 8
   server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 | ITA 9
-  server: 202.50.253.99
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本 | JPN
-  server: no.cloudbai.bond
-  port: 12962
-  type: vless
-  uuid: 5084f2b7-ebe1-4a8d-857a-559a9343fbb9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本 | JPN 2
-  server: no.cloudbai.bond
-  port: 12961
-  type: vless
-  uuid: 5084f2b7-ebe1-4a8d-857a-559a9343fbb9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
+- name: 🇮🇹 意大利 | ITA 4
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本 | JPN 3
-  server: media.gosthk.site
-  port: 57180
-  type: anytls
-  password: 1fe082ef-9dce-4481-ae92-fbd53cf2f679
+- name: 🇮🇹 意大利 | ITA 5
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  sni: media.gosthk.site
-  skip-cert-verify: true
+- name: 🇮🇹 意大利 | ITA 6
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 7
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇷 韩国 | KOR
-  server: 13.125.176.174
+  server: 3.38.117.53
   port: 443
   type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -351,14 +506,14 @@ proxies:
   sni: www.bing.com
   skip-cert-verify: true
 - name: 🇰🇷 韩国 | KOR 2
-  server: 13.125.176.174
+  server: 3.38.117.53
   port: 8443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
 - name: 🇰🇷 韩国 | KOR 3
-  server: 13.125.176.174
+  server: 3.38.117.53
   port: 443
   type: vless
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -372,29 +527,26 @@ proxies:
   network: tcp
   udp: true
 - name: 🇳🇱 荷兰 | NLD
-  server: 13.141.36.10
-  port: 443
+  server: 160.5.217.204
+  port: 80
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 185.16.110.62
-  port: 2052
-  type: vless
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  uuid: ecf6424f-b280-46c9-8522-08c814b3fb69
   tls: false
   network: ws
   ws-opts:
-    path: /?ed=2052
-    headers:
-      Host: cd90.u8o.lol
+    path: /
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 201.34.142.108
+  port: 443
+  type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
   udp: true
 - name: 🇳🇱 荷兰 | NLD 3
   server: 196.240.125.12
@@ -408,18 +560,6 @@ proxies:
   network: tcp
   udp: true
 - name: 🇳🇱 荷兰 | NLD 4
-  server: 201.34.142.108
-  port: 443
-  type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  tls: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    mode: auto
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 5
   server: 5.23.53.44
   port: 443
   type: vless
@@ -433,34 +573,22 @@ proxies:
   ws-opts:
     path: /
   udp: true
-- name: 🇳🇱 荷兰 | NLD 6
-  server: ipfast.kingmna.com
+- name: 🇵🇱 波兰 | POL
+  server: 85.208.86.68
   port: 443
   type: vless
-  uuid: 8e626387-6fc8-4d3c-9877-dc1fbaf2bc68
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
   tls: true
-  servername: cdn.akamai.steamstatic.com
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-    headers:
-      Host: netherji.global.ssl.fastly.net.
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS
-  server: 201.24.116.192
-  port: 443
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
+  alpn:
+  - h2
+  servername: river-3-317.rtbcdn.ru
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: mobile.api.Event
+    grpc-service-name: api.v1.StreamService
   udp: true
-- name: 🇷🇺 俄罗斯 | RUS 2
+- name: 🇷🇺 俄罗斯 | RUS
   server: 201.51.12.98
   port: 443
   type: vless
@@ -473,37 +601,17 @@ proxies:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
   udp: true
+- name: 🇷🇺 俄罗斯 | RUS 2
+  server: 185.189.195.19
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 - name: 🇷🇺 俄罗斯 | RUS 3
-  server: sandstone.gerqix.online
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: sandstone.gerqix.online
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de6.v1
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS 4
-  server: vps3.nemnogogo.com
-  port: 443
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  alpn:
-  - h2
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS 5
   server: leviko-ru0640.shopingggg.ir
   port: 443
   type: vless
@@ -518,45 +626,8 @@ proxies:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
   udp: true
-- name: 🇸🇦 SA_46
-  server: platform128.golnamakcert.top
-  port: 80
-  type: vless
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-  udp: true
 - name: 🇸🇬 新加坡 | SGP
-  server: 47.131.229.91
-  port: 443
-  type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | SGP 2
-  server: 7sdhc.mjhy2.com
-  port: 1443
-  type: hysteria2
-  password: 967fbc94-fccd-46c2-9241-be92d4906186
-  auth: 967fbc94-fccd-46c2-9241-be92d4906186
-  sni: sg.mjhy2.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 3
-  server: 47.131.229.91
-  port: 8443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 4
-  server: 47.131.229.91
+  server: 54.179.237.144
   port: 443
   type: vless
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -565,70 +636,43 @@ proxies:
   reality-opts:
     public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
     short-id: 819a87bf1651bf44
-  servername: clawfarm.ai.risk-vantagefx.com
+  servername: edgee.io
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇸🇬 新加坡 | SGP 5
-  server: no.cloudbai.bond
-  port: 12963
-  type: vless
-  uuid: 5084f2b7-ebe1-4a8d-857a-559a9343fbb9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 6
-  server: u2xak.mjanyt.com
-  port: 1662
-  type: anytls
-  password: 967fbc94-fccd-46c2-9241-be92d4906186
-  udp: true
-  sni: any.mjanyt.com
-  skip-cert-verify: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA
-  server: 45.86.74.193
+- name: 🇸🇬 新加坡 | SGP 2
+  server: 54.179.237.144
   port: 443
   type: hysteria2
-  password: 216c50f9-37dc-457d-b3f5-90732791d10d
-  auth: 216c50f9-37dc-457d-b3f5-90732791d10d
-  sni: media.embrofree.org
-  up: 100
-  down: 200
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
   skip-cert-verify: true
-  alpn:
-  - h3
+- name: 🇸🇬 新加坡 | SGP 3
+  server: 54.179.237.144
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
-- name: 🇺🇸 美国 | USA 2
-  server: 109.172.87.68
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
-  type: vless
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  tls: true
-  alpn:
-  - h2
-  servername: rusamicro67.richhoodfoc.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v2/telemetry/c3a474d77a
-    host: rusamicro67.richhoodfoc.com
-    mode: auto
+  type: anytls
+  password: 0324fbc29561
   udp: true
-- name: 🇺🇸 美国 | USA 3
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  server: theme.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
+  udp: true
+  sni: theme.lovehk.xyz
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA
   server: 162.35.101.177
   port: 443
   type: vless
@@ -643,43 +687,38 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: 99f2107b03f8
-- name: 🇺🇸 美国 | USA 4
-  server: 176.122.176.214
-  port: 15555
+- name: 🇺🇸 美国 | USA 2
+  server: 141.193.213.20
+  port: 8443
   type: vless
-  uuid: 0fcced9f-7436-48e1-b268-f837be824506
-  tls: false
+  uuid: 131e581e-42c2-474d-a22f-91d19f5b4652
+  tls: true
+  servername: sg16.gigaray.store
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /ws
-  udp: true
-- name: 🇺🇸 美国 | USA 5
-  server: fctwi.xiaoyan.io
-  port: 16648
-  type: vmess
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
+    path: /gigaray
     headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-- name: 🇺🇸 美国 | USA 6
+      Host: sg16.gigaray.store
+  udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 177.1.187.227
+  port: 8443
+  type: vless
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: R4druLIO_Vb9TrkYUUWsof5S4e5kwaAjh9qQob2kLlI
+  servername: ofd.ru
+  client-fingerprint: edge
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 4
   server: signal.lovehk.xyz
   port: 443
   type: anytls
   password: e747a3a6-1759-4211-a759-75e0ef2ea52b
-  udp: true
-  sni: signal.lovehk.xyz
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 7
-  server: signal.lovehk.xyz
-  port: 443
-  type: anytls
-  password: 934f37d8-efdc-4bb2-9cd3-d55ae5de6213
   udp: true
   sni: signal.lovehk.xyz
   skip-cert-verify: true
@@ -697,11 +736,3 @@ proxies:
     headers:
       Host: 221.133.21.135
   udp: true
-- name: 🇻🇳 越南 | VNM 2
-  server: u2xak.mjanyt.com
-  port: 1665
-  type: anytls
-  password: 967fbc94-fccd-46c2-9241-be92d4906186
-  udp: true
-  sni: any.mjanyt.com
-  skip-cert-verify: true
