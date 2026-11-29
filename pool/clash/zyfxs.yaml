@@ -1,181 +1,129 @@
 proxies:
 - type: vless
-  name: youtube@资源分享师_01
-  server: 8.35.211.73
-  port: 2087
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  udp: true
-  tls: true
-  servername: d39333476.pages.dev
-  sni: d39333476.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /resource
-    headers:
-      Host: d39333476.pages.dev
-- type: vless
-  name: 🇳🇱_荷兰_youtube@资源分享师_03
-  server: 188.164.248.110
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_01
+  server: 136.148.83.71
   port: 443
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
-  servername: imanvipreserved.pages.dev
-  sni: imanvipreserved.pages.dev
+  servername: wccfu-ru-79dc.my-fade.cloud
+  sni: wccfu-ru-79dc.my-fade.cloud
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: imanvipreserved.pages.dev
+  client-fingerprint: qq
 - type: vless
-  name: youtube@资源分享师_04
-  server: 172.64.154.113
-  port: 8443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  udp: true
-  tls: true
-  servername: freeceshi6.frii.site
-  sni: freeceshi6.frii.site
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /proxyip=ProxyIP.JP.CMLiussss.net
-    headers:
-      Host: freeceshi6.frii.site
-- type: vless
-  name: youtube@资源分享师_05
-  server: 172.64.149.88
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_03
+  server: 195.58.46.231
   port: 443
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  uuid: bbb945a6-7d16-4099-b802-d3a7ccebd3ca
   udp: true
   tls: true
-  servername: top-e4s.pages.dev
-  sni: top-e4s.pages.dev
+  servername: node43.lmdscdn.ru
+  sni: node43.lmdscdn.ru
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: b8abb26d3cfadcfb
+  network: grpc
+  grpc-opts:
+    grpc-service-name: livestreamcontent
 - type: vless
-  name: 🇰🇷_韩国_youtube@资源分享师_06
-  server: w.fugui.us
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_05
+  server: 196.199.122.2
   port: 443
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: w.fugui.us
-  sni: w.fugui.us
+  servername: 7aa271t.es1.h1clayd.click
+  sni: 7aa271t.es1.h1clayd.click
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_10
-  server: jp2game.xyy123.win
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_07
+  server: 196.196.149.80
   port: 443
-  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: stg.nvbugspro.nvidia.com
-  sni: stg.nvbugspro.nvidia.com
+  servername: 7aa271t.es1.h1clayd.click
+  sni: 7aa271t.es1.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
-    short-id: 6a3c0a718181
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_11
-  server: jp2music.xyy123.win
+  name: 🇳🇱_荷兰_youtube@资源分享师_08
+  server: 13.141.36.10
   port: 443
-  uuid: 8816de02-ceeb-4155-a539-074e8de44ee6
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: us.amazon.com
-  sni: us.amazon.com
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: 🇳🇱_荷兰_youtube@资源分享师_09
+  server: 79.182.39.135
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  sni: 15b171g.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_11
+  server: 196.245.52.178
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  sni: 15b171g.nl7.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc
-    short-id: 253e450553a2
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_14
-  server: jp2music.xyy123.win
+  name: 🇺🇸_美国_youtube@资源分享师_12
+  server: 162.35.101.177
   port: 443
-  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: stg.nvbugspro.nvidia.com
-  sni: stg.nvbugspro.nvidia.com
+  servername: 0592efg.us8.h1clayd.click
+  sni: 0592efg.us8.h1clayd.click
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: edge
   reality-opts:
-    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
-    short-id: 6a3c0a718181
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_15
-  server: dl.zanjanphone.ir
-  port: 42138
-  uuid: 4fdf9cd1-b7cf-4989-9d3a-63e4efb2b4b3
-  udp: true
-  tls: true
-  servername: login.zanjanphone.ir
-  sni: login.zanjanphone.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: login.zanjanphone.ir
-- type: vless
-  name: youtube@资源分享师_16
-  server: 172.67.67.89
-  port: 443
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  udp: true
-  tls: true
-  servername: 1.proxy2.us.ci.
-  sni: 1.proxy2.us.ci.
-  skip-cert-verify: false
-  alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_17
-  server: saas.sin.fan
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: v2n6.11676767.xyz
-  sni: v2n6.11676767.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ranking/htm
-    headers:
-      Host: v2n6.11676767.xyz
-- type: vless
-  name: 🇳🇱_荷兰_youtube@资源分享师_18
+  name: 🇳🇱_荷兰_youtube@资源分享师_13
   server: 13.141.36.43
   port: 443
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
@@ -185,57 +133,12 @@ proxies:
   servername: 6bf329t.nl18.h1clayd.click
   sni: 6bf329t.nl18.h1clayd.click
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
     short-id: 92aee92130b46fe2
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_20
-  server: hw8.iranichergh.com
-  port: 993
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  udp: true
-  tls: true
-  servername: hw8.iranichergh.com.
-  sni: hw8.iranichergh.com.
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_21
-  server: hw8.iranichergh.com
-  port: 993
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  udp: true
-  tls: true
-  servername: hw8.iranichergh.com.
-  sni: hw8.iranichergh.com.
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_22
-  server: 107.191.53.86
-  port: 4798
-  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
-  udp: true
-  tls: true
-  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  sni: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-- type: vless
-  name: 🇳🇱_荷兰_youtube@资源分享师_23
+  name: 🇳🇱_荷兰_youtube@资源分享师_15
   server: 13.141.36.63
   port: 443
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
@@ -250,183 +153,39 @@ proxies:
     public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
     short-id: 6976d670818644cc
 - type: vless
-  name: 🇫🇮_芬兰_youtube@资源分享师_24
-  server: 31.77.138.211
+  name: youtube@资源分享师_16
+  server: 172.64.149.88
   port: 443
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-  flow: xtls-rprx-vision
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
   udp: true
   tls: true
-  servername: fi3.setlocation.top
-  sni: fi3.setlocation.top
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: CfkGhr_sLpU9RJouAtTUnX1CpDTK6hRKEl01wMtN4Ro
-    short-id: ff67a6fea811a566
-- type: vless
-  name: youtube@资源分享师_25
-  server: quirivoo.ir
-  port: 2052
-  uuid: dc780059-8b89-42d1-94eb-1c1d1bbbdd2f
-  udp: true
-  tls: false
+  servername: top-e4s.pages.dev
+  sni: top-e4s.pages.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: quirivoo.ir
+      Host: top-e4s.pages.dev
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_26
-  server: 134.199.213.162
+  name: 🇩🇪_德国_youtube@资源分享师_17
+  server: 153.56.231.73
   port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: v9-eim.pages.dev
-  sni: v9-eim.pages.dev
+  servername: 717252g.nl8.h1clayd.click
+  sni: 717252g.nl8.h1clayd.click
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_27
-  server: 2.26.251.236
-  port: 443
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: mental-deprivation.ru
-  sni: mental-deprivation.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: ios
   reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: 4ff31b18d1bd8227
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
 - type: vless
-  name: youtube@资源分享师_29
-  server: help1.digikala-aparat-zula.com
-  port: 443
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  udp: true
-  tls: true
-  servername: wallweb8.pages.dev
-  sni: wallweb8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
-- type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_30
-  server: 2.26.251.236
-  port: 443
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: mental-deprivation.ru
-  sni: mental-deprivation.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: 4ff31b18d1bd8227
-- type: trojan
-  name: 🇫🇷_法国_youtube@资源分享师_31
-  server: 146.59.105.122
-  port: 443
-  password: zhs000666
-  udp: true
-  tls: true
-  servername: 666-4sd.pages.dev
-  sni: 666-4sd.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: 666-4sd.pages.dev
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_32
-  server: eu121.cdn77.icu
-  port: 443
-  uuid: 327487f5-8665-48df-9e76-f1bee6d16557
-  udp: true
-  tls: true
-  servername: 127.0.0.1
-  sni: 127.0.0.1
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M
-    short-id: 1ed136481e0ede74
-- type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_33
-  server: jp2chat.xyy123.win
-  port: 443
-  uuid: 218345b7-3589-4c5e-9c6c-15a6c2de6895
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: blog.api.www.cloudflare.com
-  sni: blog.api.www.cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: I4sC7wO_OjKQcby3249aC1qGAmoMgHEFtRUvoLUy2yc
-    short-id: c92cbef726ee8169
-- type: vless
-  name: youtube@资源分享师_34
-  server: cf.090227.xyz
-  port: 443
-  uuid: 419032d7-2247-49c9-85c8-cc454b7c11d6
-  udp: true
-  tls: true
-  servername: tiffany-capability-very-apartments.trycloudflare.com
-  sni: tiffany-capability-very-apartments.trycloudflare.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vl-419032d7
-    headers:
-      Host: tiffany-capability-very-apartments.trycloudflare.com
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_35
-  server: 172.66.0.230
-  port: 2083
-  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
-  udp: true
-  tls: true
-  servername: helloapps.cc.cd
-  sni: helloapps.cc.cd
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: helloapps.cc.cd
-- type: trojan
-  name: 🇺🇸_美国_youtube@资源分享师_36
-  server: ipfast.kingmna.com
-  port: 443
-  password: Z-jckziI1rW4yrUMorrv0Q
-  udp: true
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: looazzboijji.global.ssl.fastly.net.
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_37
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_18
   server: 136.148.83.70
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -437,7 +196,92 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: qq
 - type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_42
+  name: 🇿🇦_南非_youtube@资源分享师_19
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_21
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: youtube@资源分享师_24
+  server: 104.18.3.64
+  port: 443
+  uuid: 8548b395-5ddd-43b4-886a-9473e43605da
+  udp: true
+  tls: true
+  servername: a1257.kqpgfib.store
+  sni: a1257.kqpgfib.store
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 4855af74b778699bbf6721ab2019229d280f1281
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_26
+  server: 196.196.148.177
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 4935e4t.de25.h1clayd.click
+  sni: 4935e4t.de25.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_28
+  server: 136.148.83.71
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+  sni: wccfu-ru-79dc.my-fade.cloud
+  skip-cert-verify: false
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_30
+  server: 153.56.231.73
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  sni: 717252g.nl8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_31
   server: 136.148.83.70
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -446,432 +290,406 @@ proxies:
   servername: aszbk-ru-78dc.my-fade.cloud
   sni: aszbk-ru-78dc.my-fade.cloud
   skip-cert-verify: false
+  client-fingerprint: chrome
 - type: vless
-  name: 🇵🇱_波兰_youtube@资源分享师_43
-  server: 201.58.178.197
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_32
+  server: 136.148.83.70
   port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
-  servername: lesson4.schoolpizorbz.xyz
-  sni: lesson4.schoolpizorbz.xyz
+  servername: aszbk-ru-78dc.my-fade.cloud
+  sni: aszbk-ru-78dc.my-fade.cloud
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-- type: vless
-  name: 🇫🇮_芬兰_youtube@资源分享师_44
-  server: 2.29.62.181
-  port: 443
-  uuid: b63bc3fe-8852-4ead-8d25-8d8d5bae79ae
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: api.steampowered.com
-  sni: api.steampowered.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 4hAezOnHPiz2LUH0NBpS7KmGVd7-AyOODfHWwyQ50kM
-    short-id: fdea6c48da968d75
 - type: vmess
-  name: 🇺🇸_美国_youtube@资源分享师_45
-  server: 172.245.106.236
-  port: 52080
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  name: 🇮🇷_伊朗_youtube@资源分享师_33
+  server: 109.94.164.74
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
   cipher: auto
   alterId: 0
   udp: true
   tls: false
-  servername: down-cdn.dingtalk.com
-  sni: down-cdn.dingtalk.com
   skip-cert-verify: false
 - type: vless
-  name: 🇮🇪_爱尔兰_youtube@资源分享师_46
-  server: 83.141.92.168
+  name: youtube@资源分享师_34
+  server: 104.19.34.37
   port: 443
-  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
-  flow: xtls-rprx-vision
+  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
   udp: true
   tls: true
-  servername: sladovna.russianpiwo.fun
-  sni: sladovna.russianpiwo.fun
+  servername: mao.kipfelmao.de5.net
+  sni: mao.kipfelmao.de5.net
   skip-cert-verify: false
   client-fingerprint: chrome
-  reality-opts:
-    public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
-    short-id: 7a7d19880a9ee786
-- type: trojan
-  name: 🇺🇸_美国_youtube@资源分享师_47
-  server: ipfast.kingmna.com
+  network: ws
+  ws-opts:
+    path: /api/v1/guests/profiles/5de14443985f/
+    headers:
+      Host: mao.kipfelmao.de5.net
+- type: vless
+  name: 🇿🇦_南非_youtube@资源分享师_35
+  server: 139.84.242.103
   port: 443
-  password: Z-jckziI1rW4yrUMorrv0Q
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: cdn.akamai.steamstatic.com
-  sni: cdn.akamai.steamstatic.com
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    path: /
     headers:
-      Host: loosnsj5aboijji.global.ssl.fastly.net
+      Host: vlso5.1d.mom
 - type: vless
-  name: 🇫🇮_芬兰_youtube@资源分享师_48
-  server: 95.216.182.174
+  name: 🇿🇦_南非_youtube@资源分享师_36
+  server: 139.84.242.103
   port: 443
-  uuid: dc8e0f03-beda-4101-84b4-1b6c84f6dbec
-  flow: xtls-rprx-vision
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
   skip-cert-verify: false
   client-fingerprint: chrome
-  reality-opts:
-    public-key: K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc
-    short-id: 29b55f87
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlso5.1d.mom
 - type: vless
-  name: 🇫🇷_法国_youtube@资源分享师_51
-  server: 13.140.156.31
-  port: 8443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  name: 🇿🇦_南非_youtube@资源分享师_37
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: v9-eim.pages.dev
-  sni: v9-eim.pages.dev
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: trojan
+  name: youtube@资源分享师_38
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  tls: true
+  servername: jiangjc.pages.dev
+  sni: jiangjc.pages.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_52
-  server: de.losserver.live
+  name: 🇳🇱_荷兰_youtube@资源分享师_39
+  server: 13.141.36.43
   port: 443
-  uuid: bab5032a-b457-45df-b4a3-d956e31c402c
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: de.losserver.live
-  sni: de.losserver.live
+  servername: 6bf329t.nl18.h1clayd.click
+  sni: 6bf329t.nl18.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_40
+  server: 162.35.101.177
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  sni: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- type: vmess
+  name: 🇮🇷_伊朗_youtube@资源分享师_42
+  server: Ir.wbzo.ir
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  servername: Ir.wbzo.ir
+  sni: Ir.wbzo.ir
+  skip-cert-verify: false
+- type: vless
+  name: youtube@资源分享师_43
+  server: cdn.8211992.xyz
+  port: 443
+  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
+  udp: true
+  tls: true
+  servername: mao.kipfelmao.de5.net
+  sni: mao.kipfelmao.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api/v1/guests/profiles/5de14443985f/
+    headers:
+      Host: mao.kipfelmao.de5.net
+- type: vmess
+  name: 🇮🇷_伊朗_youtube@资源分享师_44
+  server: Ir.wbzo.ir
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_45
+  server: 37.18.14.25
+  port: 18442
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: sbmicro731.alexdjane.am
+  sni: sbmicro731.alexdjane.am
   skip-cert-verify: false
   client-fingerprint: firefox
   reality-opts:
-    public-key: IRvdF1XS_Tb7Kw9U3huKIbPPxOfRVEsGFPUllw1kCho
-    short-id: 7b
+    public-key: qcQLgmXcaZnmi6G19qfREf1_vj-f05z8CVW0q8-4vyQ
+    short-id: fdf358c631f381c3
 - type: vless
-  name: 🇳🇱_荷兰_youtube@资源分享师_53
-  server: 144.31.203.145
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_46
+  server: 153.51.174.93
   port: 443
   uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: nemicro543.aidating.am
-  sni: nemicro543.aidating.am
+  servername: files.digritallol.com
+  sni: files.digritallol.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: edge
   reality-opts:
-    public-key: MAcch2LXcj3xo0ZZQIBvxS4GptpZ9ipzFNNn2BUa6mg
-    short-id: a54ec85c94547b17
-- type: vless
-  name: 🇦🇲_亚美尼亚_youtube@资源分享师_54
-  server: 91.192.158.104
+    public-key: FmH06hSx9EeWD2rSoIDxr_LT0kuspuA3CnWBAOciZhE
+    short-id: 9dcf31a09fe98e19
+- type: vmess
+  name: youtube@资源分享师_47
+  server: configuring-machine-notices-communicate.trycloudflare.com
   port: 443
-  uuid: 0444647e-6388-4c4b-9847-1fcd5bc101ea
-  flow: xtls-rprx-vision
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  cipher: auto
+  alterId: 0
   udp: true
   tls: true
-  servername: az-fi-01-c8iyj203.farmerly.cc
-  sni: az-fi-01-c8iyj203.farmerly.cc
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 97CMGywXeHWMpnvLx59xcg6Pqb4_ZN7aqPyeaek8D2U
-    short-id: 0aeec6de7d3d1a15
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_55
-  server: 85.8.201.186
-  port: 443
-  uuid: 7aa77858-f235-0001-9434-7ab060848b17
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cdn.mornismp.ru
-  sni: cdn.mornismp.ru
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国_youtube@资源分享师_56
-  server: 8.209.80.17
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: trojan
-  name: 🇺🇸_美国_youtube@资源分享师_57
-  server: ipfast.kingmna.com
-  port: 443
-  password: Z-jckziI1rW4yrUMorrv0Q
-  udp: true
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  sni: cdn.akamai.steamstatic.com
+  servername: configuring-machine-notices-communicate.trycloudflare.com
+  sni: configuring-machine-notices-communicate.trycloudflare.com
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
-      Host: looaboi4jji.global.ssl.fastly.net.
+      Host: configuring-machine-notices-communicate.trycloudflare.com
 - type: vless
-  name: 🇮🇷_伊朗_youtube@资源分享师_58
-  server: logout.spacecdn.ir
-  port: 1926
-  uuid: 4fdf9cd1-b7cf-4989-9d3a-63e4efb2b4b3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: login.zanjanphone.ir
-  sni: login.zanjanphone.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /user
-    headers:
-      Host: login.zanjanphone.ir
-- type: vless
-  name: 🇮🇳_印度_youtube@资源分享师_59
-  server: 147.93.171.8
-  port: 8443
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
-  udp: true
-  tls: true
-  servername: 147-93-171-8.sslip.io
-  sni: 147-93-171-8.sslip.io
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vpn-live
-    headers:
-      Host: 147-93-171-8.sslip.io
-- type: vless
-  name: 🇸🇬_新加坡_youtube@资源分享师_61
-  server: 43.170.8.95
+  name: 🇨🇾_塞浦路斯_youtube@资源分享师_48
+  server: 213.111.177.107
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /socks5=888:888@hkip.1d.mom:1080
     headers:
-      Host: jp3.yohototo.top
+      Host: vlso5.1d.mom
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_62
-  server: 31.76.127.59
+  name: 🇨🇾_塞浦路斯_youtube@资源分享师_49
+  server: 213.111.177.107
   port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: v9-eim.pages.dev
-  sni: v9-eim.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: youtube@资源分享师_64
-  server: 104.17.136.102
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: rezanoori4295.pages.dev
-  sni: rezanoori4295.pages.dev
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: rezanoori4295.pages.dev
+      Host: vlso5.1d.mom
 - type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_65
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  sni: wccfu-ru-79dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: qq
-- type: vless
-  name: youtube@资源分享师_66
-  server: 104.17.136.102
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rezanoori4295.pages.dev
-- type: trojan
-  name: 🇺🇸_美国_youtube@资源分享师_69
-  server: ipfast.kingmna.com
-  port: 443
-  password: Z-jckziI1rW4yrUMorrv0Q
-  udp: true
-  tls: true
-  servername: cdn.akamai.steamstatic.com
-  sni: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-    headers:
-      Host: looasaaa2boijji.global.ssl.fastly.net
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_70
-  server: 85.8.201.186
-  port: 443
-  uuid: 7aa77858-f235-0004-9434-7ab060848b17
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cdn.mornismp.ru
-  sni: cdn.mornismp.ru
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-- type: ss
-  name: 🇩🇪_德国_youtube@资源分享师_71
-  server: 47.254.167.157
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: youtube@资源分享师_74
-  server: 104.17.136.102
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  servername: rezanoori4295.pages.dev
-  sni: rezanoori4295.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_76
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  sni: wccfu-ru-79dc.my-fade.cloud
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国_youtube@资源分享师_77
-  server: 8.211.8.225
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: hysteria2
-  name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_78
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  udp: true
-  servername: mother-earth.fyi
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- type: vless
-  name: 🇨🇿_捷克_youtube@资源分享师_79
-  server: 195.133.76.254
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v9-eim.pages.dev
-  sni: v9-eim.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: 🇫🇮_芬兰_youtube@资源分享师_80
-  server: lesson13.schoolpizorbz.xyz
+  name: 🇮🇪_爱尔兰_youtube@资源分享师_50
+  server: 83.141.73.90
   port: 443
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: lesson13.schoolpizorbz.xyz
-  sni: lesson13.schoolpizorbz.xyz
+  servername: e293c7t.us6.h1clayd.click
+  sni: e293c7t.us6.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: firefox
   reality-opts:
-    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
-    short-id: 68bf8009e520f8da
-- type: ss
-  name: 🇩🇪_德国_youtube@资源分享师_81
-  server: 47.254.128.109
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+- type: vless
+  name: 🇨🇾_塞浦路斯_youtube@资源分享师_52
+  server: 213.111.177.107
   port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_82
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: trojan
-  name: 🇺🇸_美国_youtube@资源分享师_83
-  server: ipfast.kingmna.com
-  port: 443
-  password: Z-jckziI1rW4yrUMorrv0Q
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: cdn.akamai.steamstatic.com
-  sni: cdn.akamai.steamstatic.com
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    path: /socks5=888:888@hkip.1d.mom:1080
     headers:
-      Host: looasaaaboijji.global.ssl.fastly.net.
+      Host: vlso5.1d.mom
+- type: vmess
+  name: 🇮🇷_伊朗_youtube@资源分享师_53
+  server: Ir.wbzo.ir
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  servername: 47.244.120.197
+  sni: 47.244.120.197
+  skip-cert-verify: false
 - type: vless
-  name: 🇩🇴_多米尼加共和国_youtube@资源分享师_84
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_54
+  server: 178.248.236.229
+  port: 443
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 144.hexdey.com
+  sni: 144.hexdey.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+    short-id: d05a120d3506d2cc
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_56
+  server: cobblestone.merlano.monster
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: cobblestone.merlano.monster
+  sni: cobblestone.merlano.monster
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_58
+  server: 85.208.86.68
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  servername: river-4-424.rtbcdn.ru
+  sni: river-4-424.rtbcdn.ru
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_59
+  server: cobblestone.merlano.monster
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: cobblestone.merlano.monster
+  sni: cobblestone.merlano.monster
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_60
+  server: sandstone.gerqix.online
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: sandstone.gerqix.online
+  sni: sandstone.gerqix.online
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de6.v1
+- type: vless
+  name: 🇰🇿_哈萨克斯坦_youtube@资源分享师_61
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sni: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_62
+  server: 177.1.187.227
+  port: 8443
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: ofd.ru
+  sni: ofd.ru
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: R4druLIO_Vb9TrkYUUWsof5S4e5kwaAjh9qQob2kLlI
+- type: vless
+  name: 🇰🇿_哈萨克斯坦_youtube@资源分享师_64
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sni: usr-6b09ce88-api-v3.alcors.net
+  skip-cert-verify: false
+- type: vless
+  name: 🇩🇴_多米尼加共和国_youtube@资源分享师_66
   server: 181.36.229.212
   port: 443
   uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
@@ -891,420 +709,476 @@ proxies:
     headers:
       Host: 1.proxy2.us.ci.
 - type: vless
-  name: 🇹🇼_台湾_youtube@资源分享师_85
-  server: 154.40.61.186
-  port: 8443
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  udp: true
-  tls: true
-  servername: senflarelink-node-wj1gsa.pages.dev
-  sni: senflarelink-node-wj1gsa.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /flow=fp=chrome
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_86
-  server: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
+  name: 🇩🇪_德国_youtube@资源分享师_67
+  server: 5509f1g.ch4.h1clayd.click
   port: 443
-  uuid: 1fd2e2d1-96f5-2056-19fd-b375b1a9d851
+  uuid: 0ab4c9ba-9fba-4b89-9ab0-45ee78a1af9a
   udp: true
   tls: true
-  servername: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-  sni: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ffad70ffdfc3bcda
-    headers:
-      Host: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_87
-  server: 85.8.201.186
-  port: 443
-  uuid: 7aa77858-f235-000c-9434-7ab060848b17
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cdn.mornismp.ru
-  sni: cdn.mornismp.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_88
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 144.hexdey.com
-  sni: 144.hexdey.com
+  servername: 5509f1g.ch4.h1clayd.click
+  sni: 5509f1g.ch4.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: firefox
   reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: d05a120d3506d2cc
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_89
-  server: 196.196.148.177
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 4935e4t.de25.h1clayd.click
-  sni: 4935e4t.de25.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-- type: vless
-  name: youtube@资源分享师_90
-  server: 104.18.125.108
-  port: 8443
-  uuid: 63daab7f-4ae1-4d19-af87-d2f515dd8e6a
-  udp: true
-  tls: true
-  servername: a1038.o7c4pzv.com
-  sni: a1038.o7c4pzv.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
+    public-key: 6xP53Ah-3bPdiJI0GZdINzTqDIwVX4vFtd0WdkZ4l20
+    short-id: f88d016a50b0ab12
   network: grpc
   grpc-opts:
-    grpc-service-name: 027d3bb2e0c1cbe6d75214da2ded03f8
-- type: vmess
-  name: 🇮🇷_伊朗_youtube@资源分享师_92
-  server: Ir.wbzo.ir
-  port: 2070
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: false
+    grpc-service-name: 7018e4c1798f
 - type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_93
-  server: 136.148.83.70
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_68
+  server: bookend.filnex.baby
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   udp: true
   tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  sni: aszbk-ru-78dc.my-fade.cloud
+  servername: ferncrest.gerqix.online
+  sni: ferncrest.gerqix.online
   skip-cert-verify: false
-  client-fingerprint: chrome
-- type: vless
-  name: youtube@资源分享师_94
-  server: cdn.8211992.xyz
-  port: 443
-  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
-  udp: true
-  tls: true
-  servername: mao.kipfelmao.de5.net
-  sni: mao.kipfelmao.de5.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /api/v1/guests/profiles/5de14443985f/
+    path: /api/de1/stream
     headers:
-      Host: mao.kipfelmao.de5.net
-- type: ss
-  name: 🇮🇷_伊朗_youtube@资源分享师_96
-  server: 81.12.35.242
+      Host: bookend.filnex.baby
+- type: vless
+  name: 🇰🇿_哈萨克斯坦_youtube@资源分享师_69
+  server: 196.198.111.173
   port: 8443
-  password: kNek+POwGgn5qhhcIOxN+w==:K7GK+Epcy2jRRMi3BPXTOQ==
-  cipher: 2022-blake3-aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: youtube@资源分享师_99
-  server: 104.18.42.98
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: ss
-  name: 🇮🇷_伊朗_youtube@资源分享师_100
-  server: 81.12.33.27
-  port: 8443
-  password: LD9xA0I5NrE/aPKvmXN0kQ==:K7GK+Epcy2jRRMi3BPXTOQ==
-  cipher: 2022-blake3-aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_101
-  server: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-  port: 443
-  uuid: 1fd2e2d1-96f5-2056-19fd-b375b1a9d851
-  udp: true
-  tls: true
-  servername: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-  sni: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ffad70ffdfc3bcda
-    headers:
-      Host: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
-- type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_105
-  server: 153.56.231.73
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 717252g.nl8.h1clayd.click
-  sni: 717252g.nl8.h1clayd.click
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sni: usr-6b09ce88-api-v3.alcors.net
   skip-cert-verify: false
   client-fingerprint: firefox
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
 - type: vless
-  name: youtube@资源分享师_106
-  server: q.bn-02.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
+  name: 🇰🇿_哈萨克斯坦_youtube@资源分享师_71
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: q.bn-02.kdns.fr
-  sni: q.bn-02.kdns.fr
+  servername: usr-6b09ce88-api-v3.alcors.net
+  sni: usr-6b09ce88-api-v3.alcors.net
   skip-cert-verify: false
   alpn:
   - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fSCiofYozRzMECOJeMxhaZih50
 - type: vless
-  name: 🇮🇷_伊朗_youtube@资源分享师_110
-  server: ns2.irts.lol
+  name: 🇩🇴_多米尼加共和国_youtube@资源分享师_72
+  server: 181.36.229.212
   port: 443
-  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
   udp: true
   tls: true
-  servername: ns2.irts.lol
-  sni: ns2.irts.lol
+  servername: 1.proxy2.us.ci.
+  sni: 1.proxy2.us.ci.
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_73
+  server: 85.208.86.68
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  servername: river-3-317.rtbcdn.ru
+  sni: river-3-317.rtbcdn.ru
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+- type: vless
+  name: 🇨🇿_捷克_youtube@资源分享师_74
+  server: 195.133.76.254
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v9-eim.pages.dev
+  sni: v9-eim.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: 🇨🇾_塞浦路斯_youtube@资源分享师_75
+  server: 213.111.177.107
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_76
+  server: sandstone.gerqix.online
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: sandstone.gerqix.online
+  sni: sandstone.gerqix.online
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de6.v1
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_77
+  server: sienna.merlano.monster
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: sienna.merlano.monster
+  sni: sienna.merlano.monster
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_78
+  server: 82.202.182.12
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  udp: true
+  tls: true
+  servername: max.ru
+  sni: max.ru
+  skip-cert-verify: false
+  client-fingerprint: qq
+  reality-opts:
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: 9473acb8aaf08627
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_79
+  server: woodgrain.filnex.baby
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: larchbank.elvano.website
+  sni: larchbank.elvano.website
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: woodgrain.filnex.baby
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_80
+  server: woodgrain.filnex.baby
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: larchbank.elvano.website
+  sni: larchbank.elvano.website
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: woodgrain.filnex.baby
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_81
+  server: sienna.merlano.monster
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: sienna.merlano.monster
+  sni: sienna.merlano.monster
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_83
+  server: 82.202.182.32
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  udp: true
+  tls: true
+  servername: max.ru
+  sni: max.ru
+  skip-cert-verify: false
+  client-fingerprint: qq
+  reality-opts:
+    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
+    short-id: 4b198dc3bfffb7af
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_84
+  server: 196.240.125.12
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v2-6b09ce88.vmagnum.win
+  sni: api-v2-6b09ce88.vmagnum.win
   skip-cert-verify: false
   client-fingerprint: chrome
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_89
+  server: 85.208.86.68
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  servername: river-3-364.rtbcdn.ru
+  sni: river-3-364.rtbcdn.ru
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
 - type: vmess
-  name: 🇮🇷_伊朗_youtube@资源分享师_111
-  server: Ir.wbzo.ir
-  port: 2080
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  name: 🇺🇸_美国_youtube@资源分享师_90
+  server: 107.172.18.132
+  port: 52080
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
   cipher: auto
   alterId: 0
   udp: true
   tls: false
   skip-cert-verify: false
 - type: vless
-  name: youtube@资源分享师_113
-  server: 104.18.3.64
+  name: 🇩🇪_德国_youtube@资源分享师_93
+  server: 18.193.69.87
   port: 443
-  uuid: 8548b395-5ddd-43b4-886a-9473e43605da
+  uuid: 632a4f96-e02f-4f9f-a995-8a5f1ffffd04
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: a1257.kqpgfib.store
-  sni: a1257.kqpgfib.store
+  servername: www.amazon.com
+  sni: www.amazon.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI
+- type: vless
+  name: 🇪🇪_爱沙尼亚_youtube@资源分享师_94
+  server: 114.129.9.132
+  port: 8443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  tls: true
+  servername: vp58.cc.cd
+  sni: vp58.cc.cd
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 4855af74b778699bbf6721ab2019229d280f1281
+  network: ws
+  ws-opts:
+    path: /TelegramU0001F1E8U0001F1F3+@VPNine1fp=chrome
+    headers:
+      Host: vp58.cc.cd
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_114
-  server: 162.35.101.177
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_95
+  server: 193.124.66.208
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
+  servername: rufinmicro1.gangplatform.com
+  sni: rufinmicro1.gangplatform.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7LBetmnWiUHWLTnW_sflaJvDfgSkTIe1BE6zw_dg1xY
+    short-id: 899cbfb833ccbe51
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_96
+  server: mintleaf.moltex.click
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: mintleaf.moltex.click
+  sni: mintleaf.moltex.click
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+- type: vless
+  name: 🇵🇱_波兰_youtube@资源分享师_97
+  server: 187.52.45.236
+  port: 443
+  uuid: 70d8651a-3fce-4e11-8f13-912ee01c1066
+  udp: true
+  tls: true
+  servername: povar.tallreed.com
+  sni: povar.tallreed.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FjY0N4j06c6zkK2Rrk3fIs3L5W48CwsYaSoiGnts-jI
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_98
+  server: sclass-a1.catcat321.com
+  port: 20017
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- type: vless
+  name: 🇱🇺_卢森堡_youtube@资源分享师_99
+  server: fra2-pool-rw.hpdata.click
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: wargaming.net
+  sni: wargaming.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc
+    short-id: d5edb85fa182f3c1
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_100
+  server: harbor.gerqix.online
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  tls: true
+  servername: moorhen.gerqix.online
+  sni: moorhen.gerqix.online
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: harbor.gerqix.online
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_102
+  server: 196.240.125.12
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v2-6b09ce88.vmagnum.win
+  sni: api-v2-6b09ce88.vmagnum.win
+  skip-cert-verify: false
+  client-fingerprint: ios
+- type: vless
+  name: 🇱🇺_卢森堡_youtube@资源分享师_103
+  server: pl2r-a.hpdata.click
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: wargaming.net
+  sni: wargaming.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg
+    short-id: b41a7f2ce963d81a
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_104
+  server: 188.124.47.142
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: nevelo746.lkfnvflknsdn.com
+  sni: nevelo746.lkfnvflknsdn.com
   skip-cert-verify: false
   client-fingerprint: edge
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
+    public-key: ycJ_8WiiqmX5ETb6hYcqV1P329m9Qc5Dfu6gPp6RFmE
+    short-id: 6d7b09cc29a42605
 - type: vless
-  name: 🇳🇱_荷兰_youtube@资源分享师_115
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- type: vless
-  name: youtube@资源分享师_116
-  server: xx.rr-0h.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: xx.rr-0h.kdns.fr
-  sni: xx.rr-0h.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: ss
-  name: 🇮🇷_伊朗_youtube@资源分享师_117
-  server: 5.57.38.203
-  port: 8080
-  password: 2h2sVz3hkzbMykbD9hduOA==:K7GK+Epcy2jRRMi3BPXTOQ==
-  cipher: 2022-blake3-aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇳🇱_荷兰_youtube@资源分享师_118
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  sni: 15b171g.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- type: vless
-  name: youtube@资源分享师_119
-  server: 444.vbp.ccwu.cc
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: 444.vbp.ccwu.cc
-  sni: 444.vbp.ccwu.cc
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: vless
-  name: youtube@资源分享师_120
-  server: qqqqqqqq.bn-02.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: qqqqqqqq.bn-02.kdns.fr
-  sni: qqqqqqqq.bn-02.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fSCiofYozRzMECOJeMxhaZih50
-- type: vless
-  name: youtube@资源分享师_124
-  server: e.y9-00.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: e.y9-00.kdns.fr
-  sni: e.y9-00.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fSCiofYozRzMECOJeMxhaZih50
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_125
-  server: 196.196.149.81
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_105
+  server: 196.240.125.12
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 7aa271t.es1.h1clayd.click
-  sni: 7aa271t.es1.h1clayd.click
+  servername: api-v2-6b09ce88.vmagnum.win
+  sni: api-v2-6b09ce88.vmagnum.win
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
 - type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_127
-  server: 196.199.122.2
+  name: 🇲🇩_摩尔多瓦_youtube@资源分享师_106
+  server: 185.153.198.86
   port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
   udp: true
   tls: true
-  servername: 7aa271t.es1.h1clayd.click
-  sni: 7aa271t.es1.h1clayd.click
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
   skip-cert-verify: false
   client-fingerprint: chrome
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
 - type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_128
-  server: 196.199.122.2
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_107
+  server: harbor.gerqix.online
   port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   udp: true
   tls: true
-  servername: 7aa271t.es1.h1clayd.click
-  sni: 7aa271t.es1.h1clayd.click
+  servername: moorhen.gerqix.online
+  sni: moorhen.gerqix.online
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: harbor.gerqix.online
 - type: vless
-  name: youtube@资源分享师_132
-  server: 104.18.153.10
+  name: 🇸🇬_新加坡_youtube@资源分享师_108
+  server: 43.170.8.95
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -1317,8 +1191,354 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- type: vmess
+  name: 🇺🇸_美国_youtube@资源分享师_109
+  server: 172.245.106.236
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  servername: down-cdn.dingtalk.com
+  sni: down-cdn.dingtalk.com
+  skip-cert-verify: false
 - type: vless
-  name: youtube@资源分享师_133
+  name: 🇮🇳_印度_youtube@资源分享师_111
+  server: 185.222.30.149
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: nemicro473.nashjournal1.com
+  sni: nemicro473.nashjournal1.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: E2VU2gVSjS7QPkgCNmyC3sp1uNjUrdA-Tm4vCR4tEw0
+    short-id: 7066aedcee832680
+- type: vless
+  name: 🇬🇧_英国_youtube@资源分享师_112
+  server: nl-pool-rw-04.hpdata.click
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: wargaming.net
+  sni: wargaming.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 8O5GUxAy3ZldRJKKW6WirDwVYZNGY7ZS4b1sMeE8OSw
+    short-id: 7df9182c9163d8f3
+- type: vless
+  name: 🇲🇩_摩尔多瓦_youtube@资源分享师_113
+  server: 185.153.198.86
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_114
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  udp: true
+  tls: true
+  servername: 71b840t.de7.h1clayd.click
+  sni: 71b840t.de7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+- type: vless
+  name: 🇨🇭_瑞士_youtube@资源分享师_115
+  server: 45.131.184.173
+  port: 8443
+  uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: de8.devtalks.pro
+  sni: de8.devtalks.pro
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+    short-id: 7da3ba09a037e956
+- type: vmess
+  name: 🇺🇸_美国_youtube@资源分享师_117
+  server: 172.245.106.236
+  port: 23567
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  servername: down-cdn.dingtalk.com
+  sni: down-cdn.dingtalk.com
+  skip-cert-verify: false
+- type: vless
+  name: 🇳🇱_荷兰_youtube@资源分享师_118
+  server: c353abt.es11.h1clayd.shop
+  port: 443
+  uuid: 0ab4c9ba-9fba-4b89-9ab0-45ee78a1af9a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: c353abt.es11.h1clayd.shop
+  sni: c353abt.es11.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eYKLFr3Jz14re6BUiCNDujKxmUP4-SzCnSQvxVGfaCY
+    short-id: 3dcd74a8248d6bff
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_119
+  server: 45.150.37.169
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: rumicro641.richhoodfoc.com
+  sni: rumicro641.richhoodfoc.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2GYWewnpSKVqp2AXm1hEZ-av8iApLPa62V7rxpxt1SE
+    short-id: b9bb317e9c9e2627
+- type: ss
+  name: 🇩🇪_德国_youtube@资源分享师_120
+  server: 47.254.170.95
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_121
+  server: 5.188.72.82
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: natakeh743.lkfnvflknsdn.com
+  sni: natakeh743.lkfnvflknsdn.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc
+    short-id: e6accea441fd1d07
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_122
+  server: 31.76.127.59
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v9-eim.pages.dev
+  sni: v9-eim.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_124
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  sni: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- type: vless
+  name: 🇨🇿_捷克_youtube@资源分享师_126
+  server: 103.200.28.8
+  port: 25812
+  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  udp: true
+  tls: true
+  servername: cz2.jetstoreapp.ru
+  sni: cz2.jetstoreapp.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
+- type: vless
+  name: 🇱🇺_卢森堡_youtube@资源分享师_128
+  server: fi-pool-rw.hpdata.click
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: wargaming.net
+  sni: wargaming.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
+    short-id: c28fef206ef396db
+- type: vless
+  name: 🇲🇩_摩尔多瓦_youtube@资源分享师_129
+  server: 143.246.219.3
+  port: 8444
+  uuid: 240cb330-efc6-4d06-b5de-eb5fa8c7cc47
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.bt.com
+  sni: www.bt.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY
+    short-id: ae8011590fe847fa
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_131
+  server: 134.199.213.162
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v9-eim.pages.dev
+  sni: v9-eim.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_132
+  server: 18.171.166.6
+  port: 443
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  name: 🇯🇵_日本_youtube@资源分享师_133
+  server: 107.191.53.86
+  port: 4798
+  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
+  udp: true
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  sni: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_134
+  server: lu3-pool-rw.hpdata.click
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: wargaming.net
+  sni: wargaming.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU
+    short-id: 47627d90f0ae48eb
+- type: vless
+  name: 🇵🇱_波兰_youtube@资源分享师_136
+  server: 81.90.17.116
+  port: 777
+  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
+  udp: true
+  tls: true
+  servername: it.nvidia.com
+  sni: it.nvidia.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
+    short-id: 8a0cce76
+  network: grpc
+  grpc-opts: {}
+- type: vless
+  name: youtube@资源分享师_137
+  server: 172.67.67.89
+  port: 443
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  udp: true
+  tls: true
+  servername: 1.proxy2.us.ci.
+  sni: 1.proxy2.us.ci.
+  skip-cert-verify: false
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_138
+  server: 13.143.128.147
+  port: 443
+  uuid: 3bb9bbf8-3972-4b85-8b8a-7cfa8ac6acb9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cedarvault.agency
+  sni: cedarvault.agency
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3uiDKbB2f5vxitCqJw0bMlav7WZ5K-GOhnipoBXYDjk
+    short-id: 2df68da56b149ec7
+- type: vless
+  name: youtube@资源分享师_139
+  server: 172.67.67.89
+  port: 443
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  udp: true
+  tls: true
+  servername: 1.proxy2.us.ci.
+  sni: 1.proxy2.us.ci.
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- type: vless
+  name: youtube@资源分享师_140
   server: 172.64.152.19
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -1333,127 +1553,78 @@ proxies:
     headers:
       Host: jp3.yohototo.top
 - type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_134
-  server: 196.196.148.85
+  name: youtube@资源分享师_141
+  server: 104.18.42.98
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- type: vless
-  name: youtube@资源分享师_136
-  server: aaa.333333331.xyz
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: aaa.333333331.xyz
-  sni: aaa.333333331.xyz
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_137
-  server: 162.35.101.177
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
   skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- type: vless
+  name: 🇹🇼_台湾_youtube@资源分享师_145
+  server: free.fugui.lol
+  port: 54075
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: swdist.apple.com
+  sni: swdist.apple.com
+  skip-cert-verify: false
+  client-fingerprint: ios
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+- type: vless
+  name: youtube@资源分享师_147
+  server: 172.64.154.113
+  port: 8443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  udp: true
+  tls: true
+  servername: freeceshi6.frii.site
+  sni: freeceshi6.frii.site
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /proxyip=ProxyIP.JP.CMLiussss.net
+    headers:
+      Host: freeceshi6.frii.site
+- type: vless
+  name: youtube@资源分享师_151
+  server: 8.35.211.73
+  port: 2087
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  tls: true
+  servername: d39333476.pages.dev
+  sni: d39333476.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /resource
+    headers:
+      Host: d39333476.pages.dev
 - type: ss
-  name: 🇮🇷_伊朗_youtube@资源分享师_139
-  server: ir.wbzo.ir
-  port: 2060
-  password: pmZmPZcbrauTSbfdc6-RLIaR_F7bW3H1
+  name: 🇺🇸_美国_youtube@资源分享师_07
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   cipher: chacha20-ietf-poly1305
   udp: true
   tls: false
   skip-cert-verify: false
 - type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_144
-  server: 196.245.52.183
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  sni: 15b171g.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_145
-  server: 196.245.52.178
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  sni: 15b171g.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_148
-  server: 196.196.148.76
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 8a2e72t.nl20.h1clayd.shop
-  sni: 8a2e72t.nl20.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_149
-  server: 196.245.52.187
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 04535dt.us8.h1clayd.click
-  sni: 04535dt.us8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
-- type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_153
+  name: 🇩🇪_德国_youtube@资源分享师_16
   server: 2.26.251.236
   port: 443
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
@@ -1468,374 +1639,236 @@ proxies:
     public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
     short-id: 4ff31b18d1bd8227
 - type: vless
-  name: youtube@资源分享师_155
-  server: eeeeeee.y9-00.kdns.fr
+  name: 🇩🇪_德国_youtube@资源分享师_17_2
+  server: 2.26.251.236
   port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: eeeeeee.y9-00.kdns.fr
-  sni: eeeeeee.y9-00.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_157
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_158
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 7aa271t.es1.h1clayd.click
-  sni: 7aa271t.es1.h1clayd.click
+  servername: mental-deprivation.ru
+  sni: mental-deprivation.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: 4ff31b18d1bd8227
 - type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_165
-  server: 196.196.148.85
+  name: 🇩🇪_德国_youtube@资源分享师_18
+  server: 2.26.251.236
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- type: vless
-  name: 🇸🇨_塞舌尔_youtube@资源分享师_170
-  server: 196.196.148.90
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 7aa271t.es9.h1clayd.click
-  sni: 7aa271t.es9.h1clayd.click
+  servername: mental-deprivation.ru
+  sni: mental-deprivation.ru
   skip-cert-verify: false
   client-fingerprint: firefox
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-- type: ss
-  name: 🇮🇹_意大利_youtube@资源分享师_172
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹_意大利_youtube@资源分享师_173
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: youtube@资源分享师_174
-  server: eee.y9-00.kdns.fr
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: 4ff31b18d1bd8227
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_27
+  server: ipfast.kingmna.com
   port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
+  password: Z-jckziI1rW4yrUMorrv0Q
   udp: true
   tls: true
-  servername: eee.y9-00.kdns.fr
-  sni: eee.y9-00.kdns.fr
+  servername: cdn.akamai.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
   skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fSCiofYozRzMECOJeMxhaZih50
-- type: vless
-  name: youtube@资源分享师_07
-  server: qqqqqqq.bn-02.kdns.fr
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: loosnsj5aboijji.global.ssl.fastly.net
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_29
+  server: ipfast.kingmna.com
   port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
+  password: Z-jckziI1rW4yrUMorrv0Q
   udp: true
   tls: true
-  servername: qqqqqqq.bn-02.kdns.fr
-  sni: qqqqqqq.bn-02.kdns.fr
+  servername: cdn.akamai.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
   skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: hysteria2
-  name: 🇹🇷_土耳其_youtube@资源分享师_09
-  server: 38.60.255.241
-  port: 26001
-  password: vzZRZ3AgT04LZuKO
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: looazzboijji.global.ssl.fastly.net.
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_37
+  server: sclass-01.catcat321.com
+  port: 20186
+  password: 82a1c880-a864-4966-9cdd-d606ef82a83b
   udp: true
-  servername: tk4.czzhkractqqakfzdmrgd.cc
-  sni: tk4.czzhkractqqakfzdmrgd.cc
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
   skip-cert-verify: false
 - type: vmess
-  name: 🇯🇵_日本_youtube@资源分享师_12
-  server: gfnpy.linuxlh.xin
-  port: 16645
-  uuid: 45d18d43-639d-4719-802b-0fcd96782f30
+  name: 🇫🇷_法国_youtube@资源分享师_39
+  server: fctwi.xiaoyan.io
+  port: 16648
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
   cipher: auto
   alterId: 0
   udp: true
   tls: false
-  servername: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  sni: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
+  servername: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+  sni: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
   skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
+      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
 - type: vless
-  name: youtube@资源分享师_13
-  server: a.333333331.xyz
+  name: youtube@资源分享师_41
+  server: 104.18.12.225
   port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
+  uuid: 48bec683-7bcf-44e9-9abb-4d287fd1c752
   udp: true
   tls: true
-  servername: a.333333331.xyz
-  sni: a.333333331.xyz
+  servername: a1015.afl7t8f.com
+  sni: a1015.afl7t8f.com
   skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
+    grpc-service-name: f90349a7ff1fc988bf3f07654ba096e4
 - type: vless
-  name: youtube@资源分享师_15
-  server: xxxxx.rr-0h.kdns.fr
+  name: 🇩🇪_德国_youtube@资源分享师_42
+  server: 147.45.66.200
   port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
+  uuid: 7c768ae5-33eb-4460-b901-cffa40948c5f
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: xxxxx.rr-0h.kdns.fr
-  sni: xxxxx.rr-0h.kdns.fr
+  servername: tr.luna-nodes.com
+  sni: tr.luna-nodes.com
   skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
+  reality-opts:
+    public-key: Zulcb28Wi9kHAih8E9JVfLTdyhvWvUYQorNCiNZK5ic
+    short-id: 8a2f3f87b6f5cb54
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_43
+  server: 82.202.182.32
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  udp: true
+  tls: true
+  servername: max.ru
+  sni: max.ru
+  skip-cert-verify: false
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: vmess
-  name: 🇺🇸_美国_youtube@资源分享师_22
-  server: 172.245.106.236
-  port: 23567
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  cipher: auto
-  alterId: 0
+  reality-opts:
+    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
+    short-id: 4b198dc3bfffb7af
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_44
+  server: ipfast.kingmna.com
+  port: 443
+  password: Z-jckziI1rW4yrUMorrv0Q
+  udp: true
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: looasaaa2boijji.global.ssl.fastly.net
+- type: hysteria2
+  name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_51
+  server: 128.254.186.163
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  servername: mother-earth.fyi
+  sni: mother-earth.fyi
+  skip-cert-verify: false
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_53
+  server: ipfast.kingmna.com
+  port: 443
+  password: Z-jckziI1rW4yrUMorrv0Q
+  udp: true
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: looasaaaboijji.global.ssl.fastly.net.
+- type: ss
+  name: 🇩🇪_德国_youtube@资源分享师_54
+  server: 47.254.128.109
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
   udp: true
   tls: false
-  servername: down-cdn.dingtalk.com
-  sni: down-cdn.dingtalk.com
+  skip-cert-verify: false
+- type: ss
+  name: 🇩🇪_德国_youtube@资源分享师_55
+  server: 47.254.167.157
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
   skip-cert-verify: false
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_29
-  server: 109.176.202.177
-  port: 443
-  uuid: b92fa8ab-5a4b-4202-8e2d-af8e8b332193
+  name: 🇩🇪_德国_youtube@资源分享师_62_2
+  server: 153.52.138.179
+  port: 8443
+  uuid: 9f97497b-d882-4187-b33f-16d2b3e3789c
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: delivery.mp.microsoft.com
-  sni: delivery.mp.microsoft.com
+  servername: it.nvidia.com
+  sni: it.nvidia.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0
+    short-id: aace430d
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_64
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  sni: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- type: vless
+  name: 🇫🇮_芬兰_youtube@资源分享师_72
+  server: 31.77.138.211
+  port: 443
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: fi3.setlocation.top
+  sni: fi3.setlocation.top
   skip-cert-verify: false
   client-fingerprint: firefox
   reality-opts:
-    public-key: 4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8
-    short-id: ec77cd113fc57140
-- type: hysteria2
-  name: 🇺🇸_美国_youtube@资源分享师_31
-  server: d2fhy.dgswqnz18.dasdadenakgdagdakadawadsjk.com
-  port: 17218
-  password: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
-  udp: true
-  servername: d2fhy.dgswqnz18.dasdadenakgdagdakadawadsjk.com
-  sni: d2fhy.dgswqnz18.dasdadenakgdagdakadawadsjk.com
-  skip-cert-verify: false
+    public-key: CfkGhr_sLpU9RJouAtTUnX1CpDTK6hRKEl01wMtN4Ro
+    short-id: ff67a6fea811a566
 - type: vless
-  name: youtube@资源分享师_75
-  server: eeeeee.y9-00.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: eeeeee.y9-00.kdns.fr
-  sni: eeeeee.y9-00.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fSCiofYozRzMECOJeMxhaZih50
-- type: vless
-  name: youtube@资源分享师_77
-  server: 104.18.3.64
-  port: 443
-  uuid: 5d3048ae-a31f-45f9-9313-87a93bdc0a3f
-  udp: true
-  tls: true
-  servername: a1254.kqpgfib.store
-  sni: a1254.kqpgfib.store
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f0d0ff829dc5cf43b3294aa3000e60c044d8fc3d
-- type: hysteria2
-  name: 🇺🇸_美国_youtube@资源分享师_92
-  server: dnmgwfhy.dgswqnz3.dasdadenakgdagdakadawadsjk.com
-  port: 17203
-  password: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
-  udp: true
-  servername: dnmgwfhy.dgswqnz3.dasdadenakgdagdakadawadsjk.com
-  sni: dnmgwfhy.dgswqnz3.dasdadenakgdagdakadawadsjk.com
-  skip-cert-verify: false
-- type: vless
-  name: youtube@资源分享师_98
-  server: qqq.bn-02.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: qqq.bn-02.kdns.fr
-  sni: qqq.bn-02.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fSCiofYozRzMECOJeMxhaZih50
-- type: vless
-  name: youtube@资源分享师_106_2
-  server: ssssss.qw14.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: ssssss.qw14.kdns.fr
-  sni: ssssss.qw14.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: vless
-  name: youtube@资源分享师_107
-  server: q.bn-02.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  udp: true
-  tls: true
-  servername: q.bn-02.kdns.fr
-  sni: q.bn-02.kdns.fr
-  skip-cert-verify: false
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: Au6BODfCe2HoXwvO6xWTq0DdTogJXY
-- type: vmess
-  name: 🇯🇵_日本_youtube@资源分享师_118
-  server: gfnpy.linuxlh.xin
-  port: 16632
-  uuid: 45d18d43-639d-4719-802b-0fcd96782f30
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  servername: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  sni: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-- type: vmess
-  name: 🇯🇵_日本_youtube@资源分享师_121
-  server: umi2o.linuxlh.xin
-  port: 16645
-  uuid: 45d18d43-639d-4719-802b-0fcd96782f30
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  servername: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  sni: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-- type: vmess
-  name: 🇯🇵_日本_youtube@资源分享师_123
-  server: f2hr1.linuxlh.xin
-  port: 16632
-  uuid: 45d18d43-639d-4719-802b-0fcd96782f30
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  servername: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  sni: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-- type: vless
-  name: 🇷🇺_俄罗斯_youtube@资源分享师_128
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_75
   server: bookend.filnex.baby
   port: 443
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
@@ -1852,160 +1885,234 @@ proxies:
     path: /api/de1/stream
     headers:
       Host: bookend.filnex.baby
-- type: hysteria2
+- type: vless
+  name: 🇲🇩_摩尔多瓦_youtube@资源分享师_82
+  server: 5.181.156.92
+  port: 8443
+  uuid: 9f97497b-d882-4187-b33f-16d2b3e3789c
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: it.nvidia.com
+  sni: it.nvidia.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0
+    short-id: aace430d
+- type: vless
+  name: youtube@资源分享师_83
+  server: 172.66.47.74
+  port: 2083
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  udp: true
+  tls: true
+  servername: freeceshi6.frii.site
+  sni: freeceshi6.frii.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /proxyip=ProxyIP.JP.CMLiussss.net
+    headers:
+      Host: freeceshi6.frii.site
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_86
+  server: ipfast.kingmna.com
+  port: 443
+  password: Z-jckziI1rW4yrUMorrv0Q
+  udp: true
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  sni: cdn.akamai.steamstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: looaboi4jji.global.ssl.fastly.net.
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_107
+  server: 6bf329t.nl22.h1clayd.shop
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 6bf329t.nl22.h1clayd.shop
+  sni: 6bf329t.nl22.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+- type: vless
+  name: 🇮🇪_爱尔兰_youtube@资源分享师_115
+  server: 83.141.92.168
+  port: 443
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: sladovna.russianpiwo.fun
+  sni: sladovna.russianpiwo.fun
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
+    short-id: 7a7d19880a9ee786
+- type: vless
+  name: youtube@资源分享师_124
+  server: 104.18.153.10
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- type: vless
+  name: youtube@资源分享师_125
+  server: 104.26.14.111
+  port: 443
+  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
+  udp: true
+  tls: true
+  servername: mao.kipfelmao.de5.net
+  sni: mao.kipfelmao.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api/v1/guests/profiles/5de14443985f/
+    headers:
+      Host: mao.kipfelmao.de5.net
+- type: trojan
   name: 🇺🇸_美国_youtube@资源分享师_130
-  server: dnmgwfhy.dgswqnz14.dasdadenakgdagdakadawadsjk.com
-  port: 17214
-  password: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
+  server: sclass-a1.catcat321.com
+  port: 20119
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
   udp: true
-  servername: dnmgwfhy.dgswqnz14.dasdadenakgdagdakadawadsjk.com
-  sni: dnmgwfhy.dgswqnz14.dasdadenakgdagdakadawadsjk.com
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
   skip-cert-verify: false
 - type: vless
-  name: 🇸🇬_新加坡_youtube@资源分享师_131
-  server: ddggsdafast.dronzed8.dasdadenakgdagdakadawadsjk.com
-  port: 18308
-  uuid: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
+  name: 🇮🇷_伊朗_youtube@资源分享师_142
+  server: logout.spacecdn.ir
+  port: 1926
+  uuid: a52b7abc-126c-4eb0-8978-2e1e93362ba0
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
+  servername: login.zanjanphone.ir
+  sni: login.zanjanphone.ir
   skip-cert-verify: false
   client-fingerprint: chrome
-  reality-opts:
-    public-key: QzYh_L1wuKzmAKFUd77OaqKhvHl2UexMcuyb3rhE4EY
-    short-id: c6a59ae6
-- type: hysteria2
-  name: 🇺🇸_美国_youtube@资源分享师_133
-  server: dnmgwfhy.dgswqnz13.dasdadenakgdagdakadawadsjk.com
-  port: 17213
-  password: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
-  udp: true
-  servername: dnmgwfhy.dgswqnz13.dasdadenakgdagdakadawadsjk.com
-  sni: dnmgwfhy.dgswqnz13.dasdadenakgdagdakadawadsjk.com
-  skip-cert-verify: false
-- type: vmess
-  name: 🇯🇵_日本_youtube@资源分享师_134
-  server: umi2o.linuxlh.xin
-  port: 16648
-  uuid: 45d18d43-639d-4719-802b-0fcd96782f30
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  servername: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  sni: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /
+    path: /user
     headers:
-      Host: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-- type: hysteria2
-  name: 🇸🇬_新加坡_youtube@资源分享师_135
-  server: 18.142.158.10
-  port: 56001
-  password: dcADPkUXhbzRMhwp
-  udp: true
-  servername: sg-ls-a4.nebulacloud.win
-  sni: sg-ls-a4.nebulacloud.win
-  skip-cert-verify: false
-- type: hysteria2
-  name: 🇰🇷_韩国_youtube@资源分享师_136
-  server: 3.38.219.233
-  port: 26001
-  password: FvaSDOypLvhaksIE
-  udp: true
-  servername: kor-ls-e-4.orwnaubrzcrbhrdgpdtu.org
-  sni: kor-ls-e-4.orwnaubrzcrbhrdgpdtu.org
-  skip-cert-verify: false
-- type: vmess
-  name: 🇯🇵_日本_youtube@资源分享师_137
-  server: gfnpy.linuxlh.xin
-  port: 16648
-  uuid: 45d18d43-639d-4719-802b-0fcd96782f30
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  servername: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  sni: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1355e5dfda50e2620ff5f8623c1af4ad.mobgslb.tbcache.com
-- type: hysteria2
-  name: 🇸🇬_新加坡_youtube@资源分享师_138
-  server: dnmgwfhy.dgswqnz9.dasdadenakgdagdakadawadsjk.com
-  port: 17209
-  password: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
-  udp: true
-  servername: dnmgwfhy.dgswqnz9.dasdadenakgdagdakadawadsjk.com
-  sni: dnmgwfhy.dgswqnz9.dasdadenakgdagdakadawadsjk.com
-  skip-cert-verify: false
-- type: hysteria2
-  name: 🇸🇬_新加坡_youtube@资源分享师_139
-  server: dnmgwfhy.dgswqnz12.dasdadenakgdagdakadawadsjk.com
-  port: 17212
-  password: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
-  udp: true
-  servername: dnmgwfhy.dgswqnz12.dasdadenakgdagdakadawadsjk.com
-  sni: dnmgwfhy.dgswqnz12.dasdadenakgdagdakadawadsjk.com
-  skip-cert-verify: false
-- type: hysteria2
-  name: 🇰🇷_韩国_youtube@资源分享师_140
-  server: 3.38.217.93
-  port: 16001
-  password: f06VxyMMc2aU57PG
-  udp: true
-  servername: kor-ls-f-6.hogbvdxheortndkhdgws.uk
-  sni: kor-ls-f-6.hogbvdxheortndkhdgws.uk
-  skip-cert-verify: false
+      Host: login.zanjanphone.ir
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_142
-  server: ddggsdafast.dronzed1.dasdadenakgdagdakadawadsjk.com
-  port: 18301
-  uuid: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
-  flow: xtls-rprx-vision
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_155
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: QzYh_L1wuKzmAKFUd77OaqKhvHl2UexMcuyb3rhE4EY
-    short-id: c6a59ae6
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_144
-  server: ddggsdafast.dronzed2.dasdadenakgdagdakadawadsjk.com
-  port: 18302
-  uuid: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_160
+  server: 196.196.149.81
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
+  servername: 7aa271t.es1.h1clayd.click
+  sni: 7aa271t.es1.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
+- type: vless
+  name: 🇫🇷_法国_youtube@资源分享师_163
+  server: 104.253.134.201
+  port: 8880
+  uuid: d97fa448-3c3c-4da5-b9e5-8f62f35f68a0
+  udp: true
+  tls: true
+  servername: www.speedtest.net
+  sni: www.speedtest.net
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: QzYh_L1wuKzmAKFUd77OaqKhvHl2UexMcuyb3rhE4EY
-    short-id: c6a59ae6
+    public-key: JJ4PdzAFgeGhAC86np9VY1XzuyfDveJO4l3Ioic7plg
+    short-id: 28d73c90
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_145
-  server: ddggsdafast.dronzed3.dasdadenakgdagdakadawadsjk.com
-  port: 18303
-  uuid: e7b69c7a-ca6c-4c34-bf31-be6d3e3e6b6f
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_168
+  server: 196.199.122.2
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
+  servername: 7aa271t.es1.h1clayd.click
+  sni: 7aa271t.es1.h1clayd.click
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: QzYh_L1wuKzmAKFUd77OaqKhvHl2UexMcuyb3rhE4EY
-    short-id: c6a59ae6
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
+- type: vless
+  name: 🇫🇷_法国_youtube@资源分享师_170
+  server: 104.253.134.201
+  port: 8443
+  uuid: d97fa448-3c3c-4da5-b9e5-8f62f35f68a0
+  udp: true
+  tls: true
+  servername: www.datadoghq.com
+  sni: www.datadoghq.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Wp_rSGbjOkMN2cBdSfDoBEPJKow7uWCvHqeghwDDcww
+    short-id: 7aa845d5
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_172
+  server: 196.196.148.90
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 7aa271t.es9.h1clayd.click
+  sni: 7aa271t.es9.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
+- type: trojan
+  name: 🇺🇸_美国_youtube@资源分享师_188
+  server: qlql-a.catcat321.com
+  port: 20187
+  password: 0e3d37e3-222a-4e2f-a15b-6bf9b5a9ea5c
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
