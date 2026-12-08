@@ -503,20 +503,6 @@ proxies:
   ws-opts:
     path: /vless
   client-fingerprint: chrome
-- name: 分享日记_44
-  type: vless
-  server: 196.196.149.13
-  port: 25661
-  udp: true
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: true
-  servername: drive-spain.peregrine-sub.net
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
-    short-id: 515609a16c7e755d
-  client-fingerprint: chrome
 - name: 分享日记_45
   type: vless
   server: 150.241.92.209
@@ -599,6 +585,20 @@ proxies:
   ws-opts:
     path: /700gvl
   client-fingerprint: chrome
+- name: 分享日记_53
+  type: vless
+  server: 176.108.245.73
+  port: 443
+  udp: true
+  uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+  tls: true
+  servername: pawuk.belka.tv
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  client-fingerprint: edge
 - name: 分享日记_54
   type: vless
   server: sc-thenetherlands2.09vpn.com
@@ -1315,20 +1315,6 @@ proxies:
     public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
     short-id: 2d2598d60447a967
   client-fingerprint: chrome
-- name: 分享日记_116
-  type: vless
-  server: 185.230.136.79
-  port: 49895
-  udp: true
-  uuid: b2770e22-06dd-49e0-bc94-b993de8673cf
-  tls: true
-  servername: nvplm.stg.nvidia.com
-  flow: xtls-rprx-vision
-  network: tcp
-  reality-opts:
-    public-key: WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI
-    short-id: 3b
-  client-fingerprint: chrome
 - name: 分享日记_117
   type: vless
   server: 153.52.85.198
@@ -1381,32 +1367,5 @@ proxies:
   udp: true
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
-  skip-cert-verify: true
-  network: tcp
-- name: 分享日记_122
-  type: trojan
-  server: 159.194.246.98
-  port: 2095
-  udp: true
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: true
-  network: tcp
-- name: 分享日记_123
-  type: trojan
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: true
-  network: tcp
-- name: 分享日记_124
-  type: trojan
-  server: 159.194.246.98
-  port: 8443
-  udp: true
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
   skip-cert-verify: true
   network: tcp
