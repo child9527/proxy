@@ -85,36 +85,6 @@ proxies:
     path: /linkvws
     headers:
       host: avgobeat.org
-- name: 分享日记_7
-  type: vmess
-  server: 172.104.240.130
-  port: 8080
-  cipher: auto
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  tls: false
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      host: vlesse.fsonwon.tech
-- name: 分享日记_8
-  type: vmess
-  server: vlesse.fsonwon.tech
-  port: 443
-  cipher: auto
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      host: vlesse.fsonwon.tech
 - name: 分享日记_9
   type: vmess
   server: 91.107.169.224
@@ -126,21 +96,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
   network: httpupgrade
-- name: 分享日记_10
-  type: vmess
-  server: vlesse.fsonwon.tech
-  port: 8080
-  cipher: auto
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  tls: false
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      host: vlesse.fsonwon.tech
 - name: 分享日记_11
   type: vmess
   server: uk01a.anyco.vip
@@ -156,21 +111,6 @@ proxies:
     path: /ccLS/fsldse_192.m3u8
     headers:
       host: www.bing.com
-- name: 分享日记_12
-  type: vmess
-  server: 172.104.240.130
-  port: 443
-  cipher: auto
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      host: vlesse.fsonwon.tech
 - name: 分享日记_13
   type: vmess
   server: 188.114.99.137
@@ -299,17 +239,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 分享日记_23
-  type: vless
-  server: 45.62.114.36
-  port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  servername: senflarelink-node-5najhn.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
 - name: 分享日记_24
   type: vless
   server: 162.159.152.4
@@ -383,14 +312,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 分享日记_31
-  type: vless
-  server: 91.98.97.161
-  port: 48544
-  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
-  tls: false
-  servername: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-  network: tcp
 - name: 分享日记_32
   type: vless
   server: 89.124.99.206
