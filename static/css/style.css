@@ -176,6 +176,15 @@ body {
     min-width: 0;
 }
 
+.source-link {
+    color: #4aa3ff;
+    text-decoration: none;
+}
+
+.source-link:hover {
+    text-decoration: underline;
+}
+
 .copy-btn {
     background: #3a7bd5;
     color: #fff;
