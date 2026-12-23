@@ -1,9 +1,24 @@
-# Profile Enhancement Merge Template for Clash Verge
+# ============================================================
+# 全局扩展覆写（Global Merge）
+# 仅包含可静态表达的字段；动态逻辑见全局扩展脚本
+# ============================================================
 
 # ------------------------------------------------------------
 # 0. 规则提供者
 # ------------------------------------------------------------
 rule-providers:
+  my-direct:
+    type: http
+    behavior: domain
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/child9527/proxy/main/clash_rules/my-direct.yaml"
+    path: ./ruleset/my-direct.yaml
+    interval: 86400
+  my-ai:
+    type: http
+    behavior: domain
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/child9527/proxy/main/clash_rules/my-ai.yaml"
+    path: ./ruleset/my-ai.yaml
+    interval: 86400
   reject:
     type: http
     behavior: domain
@@ -70,24 +85,18 @@ rule-providers:
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt"
     path: ./ruleset/applications.yaml
     interval: 86400
-  my-direct:
-    type: http
-    behavior: domain
-    url: "https://gh-proxy.com/https://raw.githubusercontent.com/child9527/proxy/main/clash_rules/my-direct.yaml"
-    path: ./ruleset/my-direct.yaml
-    interval: 86400
-  my-ai:
-    type: http
-    behavior: domain
-    url: "https://gh-proxy.com/https://raw.githubusercontent.com/child9527/proxy/main/clash_rules/my-ai.yaml"
-    path: ./ruleset/my-ai.yaml
-    interval: 86400
 
 # ------------------------------------------------------------
 # 1. 分流规则
 # ------------------------------------------------------------
 rules:
-  # 0. 基础设施直连
+  # 0. Chrome 翻译强制走 AI 专属
+  - DOMAIN-SUFFIX,translate.googleapis.com,🤖 AI 专属
+  - DOMAIN-SUFFIX,translate-pa.googleapis.com,🤖 AI 专属
+  - DOMAIN-SUFFIX,translate.google.com,🤖 AI 专属
+  - DOMAIN-SUFFIX,jnn-pa.googleapis.com,🤖 AI 专属
+
+  # 1. 基础设施直连
   - DOMAIN-SUFFIX,gitee.com,DIRECT
   - DOMAIN-SUFFIX,gh-proxy.com,DIRECT
   - DOMAIN-SUFFIX,gh-proxy.org,DIRECT
@@ -96,7 +105,7 @@ rules:
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 
-  # 0.5 微信 / 腾讯强制直连
+  # 2. 微信 / 腾讯强制直连
   - DOMAIN-SUFFIX,weixin.qq.com,DIRECT
   - DOMAIN-SUFFIX,wechat.com,DIRECT
   - DOMAIN-SUFFIX,wx.qq.com,DIRECT
@@ -110,7 +119,7 @@ rules:
   - DOMAIN-KEYWORD,wechat,DIRECT
   - DOMAIN-KEYWORD,weixin,DIRECT
 
-  # 1. 核心 AI 服务域名硬编码
+  # 3. 核心 AI 服务域名硬编码
   - DOMAIN-SUFFIX,openai.com,🤖 AI 专属
   - DOMAIN-SUFFIX,chatgpt.com,🤖 AI 专属
   - DOMAIN-SUFFIX,oaistatic.com,🤖 AI 专属
@@ -130,37 +139,37 @@ rules:
   - DOMAIN-SUFFIX,githubcopilot.com,🤖 AI 专属
   - DOMAIN-SUFFIX,cursor.sh,🤖 AI 专属
 
-  # 国内 AI 强制直连
+  # 4. 国内 AI 强制直连
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
 
-  # 2. 个人自定义规则集
+  # 5. 个人自定义规则集
   - RULE-SET,my-ai,🤖 AI 专属
   - RULE-SET,my-direct,DIRECT
 
-  # 3. 基础防骚扰与网络隔离
+  # 6. 基础防骚扰与网络隔离
   - RULE-SET,private,DIRECT
   - RULE-SET,reject,REJECT
   - RULE-SET,applications,DIRECT
 
-  # 4. 通用直连
+  # 7. 通用直连
   - RULE-SET,direct,DIRECT
   - RULE-SET,icloud,DIRECT
   - RULE-SET,apple,DIRECT
 
-  # 5. Geo 兜底
+  # 8. Geo 兜底
   - GEOSITE,CN,DIRECT
   - GEOIP,CN,DIRECT
 
-  # 6. 个人自定义直连（补缺）
+  # 9. 个人自定义直连（补缺）
   - RULE-SET,my-direct,DIRECT
 
-  # 7. 通用代理
+  # 10. 通用代理
   - RULE-SET,google,Proxy
   - RULE-SET,proxy,Proxy
   - RULE-SET,gfw,Proxy
   - RULE-SET,tldnotcn,Proxy
 
-  # 8. 最终兜底
+  # 11. 最终兜底
   - MATCH,Proxy
 
 # ------------------------------------------------------------
@@ -245,13 +254,3 @@ geox-url:
   geosite: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
   geoip: "https://cdn.jsdelivr.net/gh/Loyalsoldier/geoip@release/geoip.dat"
   mmdb: "https://cdn.jsdelivr.net/gh/Loyalsoldier/geoip@release/Country.mmdb"
-
-# ------------------------------------------------------------
-# 4. Chrome 翻译隧道（静态部分）
-# 脚本仅负责与订阅自带 tunnels 合并去重，不再重复写入这 4 条
-# ------------------------------------------------------------
-tunnels:
-  - "tcp,127.0.0.2:443,translate.googleapis.com:443,🤖 AI 专属"
-  - "tcp,127.0.0.3:443,translate-pa.googleapis.com:443,🤖 AI 专属"
-  - "tcp,127.0.0.4:443,translate.google.com:443,🤖 AI 专属"
-  - "tcp,127.0.0.5:443,jnn-pa.googleapis.com:443,🤖 AI 专属"
